@@ -72,8 +72,8 @@ schema v1):
   "regime": "AMBER",
   "thresholds": {"green_max_p75": 5.6859, "amber_max_p90": 7.0358, "source": "…"},
   "rv20_last": 6.5121,
-  "model_forecast": "pending",
-  "var_inr_cr": 2.86
+  "model_forecast": 6.5121,
+  "var_inr_cr": 2.85
 }
 ```
 

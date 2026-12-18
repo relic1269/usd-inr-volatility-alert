@@ -63,7 +63,7 @@ def send_alert(payload: dict[str, Any], url: str | None = None) -> dict[str, Any
     The URL never appears in the return value, the log, or any message.
     """
     sent_at = datetime.now(timezone.utc).isoformat()
-    target = url or os.environ.get("MAKE_WEBHOOK_URL")
+    target = (url or os.environ.get("MAKE_WEBHOOK_URL") or "").strip()
 
     if not target:
         result = {

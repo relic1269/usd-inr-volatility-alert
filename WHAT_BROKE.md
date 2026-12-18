@@ -14,7 +14,7 @@ staleness detector (`data_loader.staleness_days`), limit 7 business days.
 
 ## 2. PRD row-count estimates vs measured reality (found 2026-12-17)
 **Broke:** The PRD estimated ~2,751 valid trading days for DEXINUS
-2016–2026. Measured: 2,855 rows pulled, **121 `'.'` holiday prints dropped**,
+2016–2026. Measured: 2,855 rows pulled, **121 blank holiday rows dropped**,
 and after the inner join across all five series the merged panel has **2,681
 rows** (oil/US-holiday calendars differ per series; inner join costs more).
 **Changed:** All splits, percentiles and scorecards use the measured 2,681-row

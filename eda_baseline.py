@@ -448,8 +448,9 @@ def ses_rolling(train_vals: np.ndarray, alpha: float) -> np.ndarray:
     hats = []
     for t in range(len(test_idx)):
         date = test_idx[t]
-        prev = rv.loc[rv.index < date].iloc[-1]  # actual rv20[t-1]
-        level = alpha * prev + (1 - alpha) * level
+        if t > 0:  # avoid double-updating on train_end
+            prev = rv.loc[rv.index < date].iloc[-1]
+            level = alpha * prev + (1 - alpha) * level
         hats.append(level)
     return np.array(hats)
 
@@ -519,9 +520,12 @@ for date, val in zip(rr.index, rr.values):
 missing = [d for d in test_idx if d not in variance_path]
 if missing:
     raise RuntimeError(f"EWMA path missing test dates: {missing[:3]}")
-ewma_hat = np.array(
-    [np.sqrt(variance_path[d]) * np.sqrt(config.TRADING_DAYS) for d in test_idx]
-)
+rr_idx = list(rr.index)
+rr_pos = {dt: i for i, dt in enumerate(rr_idx)}
+ewma_hat = np.array([
+    np.sqrt(variance_path[rr_idx[rr_pos[d] - 1]]) * np.sqrt(config.TRADING_DAYS)
+    for d in test_idx
+])
 
 # ------------------------------------------------- metrics table + CSV
 models = {

@@ -130,7 +130,8 @@ grid.to_csv(RESULTS / "arima_selection.csv", index=False)
 print("\nAIC top-5 of 18 candidate orders (train, 2124 obs):")
 print(grid.head(5).to_string(index=False))
 
-best = grid.iloc[0]
+conv = grid[grid["converged"]]
+best = conv.iloc[0] if not conv.empty else grid.iloc[0]
 best_order = (int(best.p), int(best.d), int(best.q))
 print(f"\nselected order by train AIC: ARIMA{best_order} (AIC={best.aic:.3f})")
 
@@ -414,7 +415,7 @@ print(f"-> fitting VAR({P_VAR}) (AIC choice; BIC disagrees at p={p_bic}, noted i
 
 var_res = VAR(s_tr).fit(P_VAR)
 min_root = float(np.min(np.abs(var_res.roots)))
-print(f"stability: all roots inside unit circle = {var_res.is_stable()} "
+print(f"stability: all inverse roots inside / all characteristic roots outside unit circle = {var_res.is_stable()} "
       f"(min |root| = {min_root:.4f} > 1)")
 
 gc_rows = []
@@ -451,8 +452,8 @@ fig.suptitle(f"FX_LR response to one-std shocks — VAR({P_VAR}), 20-period hori
 h_axis = np.arange(21)
 for k, ax in enumerate(axes.ravel()):
     if k < 5:
-        ax.plot(h_axis, fx_resp[:, k] * 100, color="tab:blue", lw=1.6, label="orthogonalized IRF")
-        ax.fill_between(h_axis, fx_lo[:, k] * 100, fx_hi[:, k] * 100,
+        ax.plot(h_axis, fx_resp[:, k], color="tab:blue", lw=1.6, label="orthogonalized IRF")
+        ax.fill_between(h_axis, fx_lo[:, k], fx_hi[:, k],
                          color="tab:blue", alpha=0.2, label="95% CI")
         ax.axhline(0, color="k", lw=0.7)
         ax.set_title(f"shock: {vars_[k]}", fontsize=10)

@@ -37,6 +37,8 @@ def _err(actual: pd.Series, pred: pd.Series) -> dict:
 
 
 def regime_of(value: float, p75: float, p90: float) -> str:
+    if value is None or not np.isfinite(value):
+        return "DATA_UNAVAILABLE"
     if value < p75:
         return "GREEN"
     if value <= p90:
@@ -158,7 +160,8 @@ def build() -> dict:
     forecast_json = {
         "forecast_vol_ann_pct": round(next_forecast, 4),
         "model": champ,
-        "as_of": str(champ_series.index[-1].date()),
+        "forecast_for_date": str(champ_series.index[-1].date()),
+        "info_up_to": str(champ_series.index[-2].date()),
         "method": "one-step-ahead holdout champion (lowest MAE in scorecard.csv)",
         "garch11_next_day_for_reference": round(garch_next, 4),
         "note": (
