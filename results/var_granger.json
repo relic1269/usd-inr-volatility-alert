@@ -5,33 +5,33 @@
   "lag_used": 9,
   "selection_rule": "AIC over 1..10 (BIC preferred 1; noted)",
   "stable": true,
-  "min_abs_root": 1.2243733252121647,
+  "min_abs_root": 1.2243733252121667,
   "granger_to_FX_LR": [
     {
       "causing_variable": "BRENT_LR",
       "caused_variable": "FX_LR",
-      "f_stat": 2.086041183131945,
+      "f_stat": 2.0860411831319174,
       "p_value": 0.02727788701096562,
       "reject_at_5pct": true
     },
     {
       "causing_variable": "DGS10_FD",
       "caused_variable": "FX_LR",
-      "f_stat": 2.6730538328271582,
+      "f_stat": 2.6730538328271383,
       "p_value": 0.004241851096264585,
       "reject_at_5pct": true
     },
     {
       "causing_variable": "DTWEXBGS_LR",
       "caused_variable": "FX_LR",
-      "f_stat": 3.0186398173523865,
+      "f_stat": 3.0186398173523905,
       "p_value": 0.0013252945283295692,
       "reject_at_5pct": true
     },
     {
       "causing_variable": "VIX_FD",
       "caused_variable": "FX_LR",
-      "f_stat": 2.9908861266744484,
+      "f_stat": 2.9908861266743862,
       "p_value": 0.00145727974674434,
       "reject_at_5pct": true
     }

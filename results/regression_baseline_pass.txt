@@ -1,7 +1,7 @@
 PASS 1: no leftover '.' strings in merged panel
 PASS 2: dates strictly ascending and unique
 PASS 3: zero silent zero-fills — merged values verbatim in raw pulls
-PASS 4: Frankfurter live ok (92.09, 2026-12-17)
+PASS 4: Frankfurter live ok (92.16, 2026-12-18)
 PASS 5: staleness detector symmetric & limit-aware (2 bd ok)
 PASS 6: no leakage (train ends 2024-10-02, test starts 2024-10-03)
 PASS 7: all holdout forecasts finite (no NaN/inf)

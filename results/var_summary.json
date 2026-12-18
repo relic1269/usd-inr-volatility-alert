@@ -7,12 +7,12 @@
     "rule": "AIC over 1..10"
   },
   "stable": true,
-  "min_abs_root": 1.2243733252121647,
+  "min_abs_root": 1.2243733252121667,
   "forecast_protocol": "rolling one-step, refit every 21 obs, actuals through t-1; FX_LR 1-step ahead",
   "fx_metrics": {
-    "mae": 0.20788974121328524,
-    "rmse": 0.3038874066088715,
-    "mape": 132.8488800633547,
+    "mae": 0.2078897412132852,
+    "rmse": 0.3038874066088714,
+    "mape": 132.8488800633545,
     "n": 537,
     "units": "daily log return percent (NOT annualized vol %) \u2014 not comparable to the vol rows in advanced_metrics.csv",
     "mape_note": "MAPE excludes 26 zero-return days (FX_LR == 0.0 exactly, stale H.10 prints)"

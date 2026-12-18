@@ -2,8 +2,8 @@
   "rv20": {
     "segment": "train only (up to 2024-10-02)",
     "adf": {
-      "stat": -3.953111761316733,
-      "p_value": 0.00167694438107617,
+      "stat": -3.953111761316738,
+      "p_value": 0.0016769443810761386,
       "lags_used": 26,
       "nobs": 2097,
       "critical_values": {
@@ -13,7 +13,7 @@
       }
     },
     "kpss_c": {
-      "stat": 1.7268036619789793,
+      "stat": 1.7268036619789757,
       "p_value": 0.01,
       "lags_used": 28,
       "critical_values": {
@@ -25,7 +25,7 @@
     },
     "conclusion": "rv20: ADF rejects unit root but KPSS rejects stationarity (p<=0.01) \u2014 series hovers around a slow-moving level; treat as a persistent, near-unit-root level series, not clean white noise.",
     "kpss_ct_trend_stationary_note": {
-      "stat": 0.7022669616390792,
+      "stat": 0.7022669616390781,
       "p_value": 0.01,
       "lags_used": 28,
       "critical_values": {
@@ -40,8 +40,8 @@
   "diff(rv20)": {
     "segment": "train only (up to 2024-10-02)",
     "adf": {
-      "stat": -10.526272172477299,
-      "p_value": 9.399858066221274e-19,
+      "stat": -10.526272172477327,
+      "p_value": 9.39985806621985e-19,
       "lags_used": 25,
       "nobs": 2097,
       "critical_values": {
@@ -51,7 +51,7 @@
       }
     },
     "kpss_c": {
-      "stat": 0.014750015057302925,
+      "stat": 0.01475001505730292,
       "p_value": 0.1,
       "lags_used": 13,
       "critical_values": {
@@ -66,7 +66,7 @@
   "r100": {
     "segment": "train only (up to 2024-10-02)",
     "adf": {
-      "stat": -17.344383652002353,
+      "stat": -17.344383652002335,
       "p_value": 5.316611003183915e-30,
       "lags_used": 6,
       "nobs": 2136,

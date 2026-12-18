@@ -1,11 +1,11 @@
 {
   "order": [
-    2,
+    1,
     0,
-    2
+    1
   ],
-  "aic": 1663.691277377151,
-  "bic": 1697.657615671322,
+  "aic": 1681.563668624573,
+  "bic": 1704.2078941540203,
   "selected_by": "AIC over grid p,q in {0,1,2}, d in {0,1} on train only",
   "lb_lags": [
     10,
@@ -13,16 +13,16 @@
     20
   ],
   "lb_stat": [
-    35.92485243797366,
-    38.528451989389374,
-    427.3812838324852
+    32.37441434249979,
+    33.21430317213162,
+    446.4057585609748
   ],
   "lb_p": [
-    8.67160360091757e-05,
-    0.0007534051940513168,
-    4.1902029173889025e-78
+    0.0003467703986864573,
+    0.004383699635554981,
+    4.576636395646393e-82
   ],
-  "lb_min_p": 4.1902029173889025e-78,
+  "lb_min_p": 4.576636395646393e-82,
   "whiteness_verdict": "residual autocorrelation remains at all 3 lags (all p<0.05): ARMA(p,q) on rv20 does NOT fully whiten rv20 (rv20 is a 20-day smoothed series); reported honestly rather than hunted away",
-  "converged": false
+  "converged": true
 }

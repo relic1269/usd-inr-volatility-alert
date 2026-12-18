@@ -5,21 +5,21 @@
   "period_choice_reason": "Weekly period=5 (business-day week) chosen: a 20-day rolling-std window smooths anything shorter than a month, so annual seasonality must be tested, not assumed. Measured: decomposition R2 with period=5 is 0.9858 vs period=252 0.5065; the rv20 ACF at lag 5 is 0.904 (vs lag-1 0.982) \u2014 the window forces neighbourhood ACF high, but the seasonal component itself is tiny (amplitude 0.0068 pp, 0.00000 of variance) so seasonality is NOT detectable; period=5 used to match the business-day week convention and to make the negligible seasonal share explicit rather than to claim a weekly cycle.",
   "weekly_period_5": {
     "detectable": false,
-    "seasonal_amplitude_ann_pct_points": 0.0068493105696962805,
-    "seasonal_var_share": 2.3755656508271754e-06,
+    "seasonal_amplitude_ann_pct_points": 0.006849310569696319,
+    "seasonal_var_share": 2.375565650827162e-06,
     "verdict": "not detectable \u2014 seasonal component negligible vs residual"
   },
   "annual_period_252": {
     "r2_1_minus_var_ratio": 0.5065252177177569,
     "verdict": "no annual cycle detectable: with period=252 the 'seasonal' component merely absorbs low-frequency regime wobble; the trend already carries the regimes and residuals more than double (resid std 1.361)."
   },
-  "trend_var_explained_fraction": 0.9711201937954986,
-  "seasonal_var_explained_fraction": 2.3755656508271754e-06,
+  "trend_var_explained_fraction": 0.9711201937954983,
+  "seasonal_var_explained_fraction": 2.375565650827162e-06,
   "trend_strength_hyndman": 0.9853820466083035,
   "seasonal_strength_hyndman": 0.0,
-  "residual_std": 0.23078099914893813,
-  "residual_mean": 3.157129484060451e-05,
-  "fraction_variance_explained_trend": 0.9711201937954986,
-  "fraction_variance_explained_seasonal": 2.3755656508271754e-06,
+  "residual_std": 0.23078099914893843,
+  "residual_mean": 3.1571294840613505e-05,
+  "fraction_variance_explained_trend": 0.9711201937954983,
+  "fraction_variance_explained_seasonal": 2.375565650827162e-06,
   "reading": "Trend explains ~97% of rv20 variance: volatility regimes (2016 demonetisation spike, 2020 COVID spike, 2022-23 INR depreciation, 2024-26 calm) dominate; seasonality is negligible."
 }

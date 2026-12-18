@@ -39,22 +39,22 @@
       "false_alarm_rate_pct": 8.15
     },
     "ewma_riskmetrics": {
-      "hit_rate_pct": 77.37,
+      "hit_rate_pct": 75.91,
       "actual_stress_days": 137,
-      "flagged_days": 129,
-      "hits": 106,
-      "missed_stress_days": 31,
-      "false_alarms": 23,
-      "false_alarm_rate_pct": 17.83
+      "flagged_days": 128,
+      "hits": 104,
+      "missed_stress_days": 33,
+      "false_alarms": 24,
+      "false_alarm_rate_pct": 18.75
     },
     "arima_rv20": {
       "hit_rate_pct": 91.24,
       "actual_stress_days": 137,
-      "flagged_days": 137,
+      "flagged_days": 136,
       "hits": 125,
       "missed_stress_days": 12,
-      "false_alarms": 12,
-      "false_alarm_rate_pct": 8.76
+      "false_alarms": 11,
+      "false_alarm_rate_pct": 8.09
     },
     "arch1": {
       "hit_rate_pct": 29.93,

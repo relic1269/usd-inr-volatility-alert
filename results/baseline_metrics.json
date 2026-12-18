@@ -9,30 +9,30 @@
     },
     {
       "model": "ses_alpha006",
-      "mae": 0.7321169698390582,
-      "rmse": 0.926461456358151,
-      "mape": 17.399092331877096,
+      "mae": 0.7321533987855652,
+      "rmse": 0.9264836619639621,
+      "mape": 17.399364483770192,
       "n_test": 537
     },
     {
       "model": "ses_optimal",
-      "mae": 0.18421560929316153,
-      "rmse": 0.37548319827327287,
-      "mape": 4.4383630626248864,
+      "mae": 0.1842156092931137,
+      "rmse": 0.37548319827324145,
+      "mape": 4.4383630626217645,
       "n_test": 537
     },
     {
       "model": "ets",
-      "mae": 0.18431439500202576,
-      "rmse": 0.3755704407041829,
-      "mape": 4.441588092444714,
+      "mae": 0.1843143912702963,
+      "rmse": 0.37557043801754186,
+      "mape": 4.441587979162042,
       "n_test": 537
     },
     {
       "model": "ewma_riskmetrics",
-      "mae": 0.43218350674852196,
-      "rmse": 0.550037689304146,
-      "mape": 10.241203038825475,
+      "mae": 0.45788019579279604,
+      "rmse": 0.5944992326187907,
+      "mape": 10.928310233238767,
       "n_test": 537
     }
   ],
@@ -46,7 +46,7 @@
     "protocol": "one-step-ahead rolling: forecast for t uses actuals up to t-1 only",
     "ses_alpha006": "SES fixed smoothing_level=0.06; fit once on train (initialization estimated); level carried forward and updated with observed rv20[t-1] daily; no per-step refit (alpha is fixed).",
     "ses_optimal": "same recursion with statsmodels optimal alpha (1.000000) fitted on train rv20.",
-    "ets": "ETS(A,A) additive trend (beat damped on train AIC -4327.463 vs -4326.326); refit every 21 obs on expanding window, state carried + updated daily between refits.",
+    "ets": "ETS(A,A) additive trend (beat damped on train AIC -4327.463 vs -4326.327); refit every 21 obs on expanding window, state carried + updated daily between refits.",
     "ewma_riskmetrics": "RiskMetrics EWMA on RETURNS (r100 %), NOT rv20: sigma2_t = 0.94*sigma2_{t-1} + 0.06*r_t^2 (day-t variance uses the day-t return, same information set as rv20[t] whose 20-day window contains r_t); annualized sqrt(sigma2_t)*sqrt(252); lambda=0.94 fixed (no fitted parameters); seed = mean of first 30 squared returns (train)."
   },
   "ets_refit_log": {
