@@ -1,0 +1,8 @@
+{
+  "forecast_vol_ann_pct": 6.4669,
+  "model": "naive",
+  "as_of": "2026-12-11",
+  "method": "one-step-ahead holdout champion (lowest MAE in scorecard.csv)",
+  "garch11_next_day_for_reference": 5.8224,
+  "note": "naive next-day forecast = last observed rv20 (persistence); reported honestly as the champion because measured MAE beats all fitted models on this holdout"
+}

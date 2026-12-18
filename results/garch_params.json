@@ -1,0 +1,86 @@
+{
+  "model": "GARCH(1,1)",
+  "target": "r100 = 100 x daily USD/INR log return",
+  "mean_spec": "Constant (mu insignificant under both dists but kept; Zero-mean fits documented below)",
+  "mu": 0.0012051747972619243,
+  "mu_pvalue_unconstrained_normal": 0.09045361587624816,
+  "zero_mean_unconstrained_fits": {
+    "normal": {
+      "omega": 3.024276608351214e-05,
+      "alpha1": 0.03116187604982479,
+      "beta1": 0.968838125412946
+    }
+  },
+  "dist_selected_by_train_aic": "t",
+  "dist_aic_normal": 756.1745144557774,
+  "dist_aic_t": 511.25143900965054,
+  "estimator": "constrained MLE (SLSQP on arch fix() log-likelihood), alpha1+beta1 <= 0.999",
+  "why_constrained": "unconstrained MLE is IGARCH: alpha1+beta1 = 1.000000 (normal) / 1.000000 (t); strict stationarity requires < 1",
+  "unconstrained_normal": {
+    "omega": 3.024276608351214e-05,
+    "alpha1": 0.03116187604982479,
+    "beta1": 0.968838125412946,
+    "loglik": -373.37804388752517
+  },
+  "unconstrained_t": {
+    "omega": 9.382923214582844e-05,
+    "alpha1": 0.055976326811782794,
+    "beta1": 0.9440237741692231,
+    "loglik": -250.13110051160848
+  },
+  "constrained_ll": -250.62571950482527,
+  "ll_cost_of_constraint": 0.4946189932167897,
+  "omega": 0.00011046645748865028,
+  "alpha1": 0.0555159674425307,
+  "beta1": 0.943484032882195,
+  "persistence": 0.9990000003247257,
+  "persistence_lt_1": true,
+  "half_life_days": 692.8007742612891,
+  "lb_sq_std_resid": {
+    "lags": [
+      10,
+      15,
+      20
+    ],
+    "stat": [
+      16.27088734900561,
+      22.237334500168412,
+      24.107238973177846
+    ],
+    "p": [
+      0.0921360815701464,
+      0.10173013619502903,
+      0.2377391243398229
+    ],
+    "verdict": "no remaining ARCH effects at 5% at all 3 lags"
+  },
+  "arch1": {
+    "omega": 0.08313720065516791,
+    "alpha1": 0.3675559288987606,
+    "persistence": 0.3675559288987606,
+    "half_life_days": 0.6925378965021347,
+    "aic": 795.9213057894087,
+    "lb_sq_std_resid_p": [
+      4.24657227051097e-22,
+      5.180767442605486e-22,
+      4.224859750458484e-27
+    ]
+  },
+  "forecast_protocol": "h_t from fixed-parameter GARCH recursion using actual returns through t-1; params never re-estimated on test",
+  "annualization": "vol_ann_pct = sqrt(h_t) * sqrt(252)",
+  "unit_caveat": "GARCH forecasts DAILY conditional volatility; rv20 is a 20-day smoothed realized vol \u2014 scale/smoothing mismatch acknowledged; comparison is a cross-scale benchmark",
+  "corr_garch_vol_vs_rv20_train": 0.952025041727663,
+  "corr_garch_vol_vs_rv20_test": 0.9328909929989488,
+  "test_metrics_vs_rv20": {
+    "mae": 0.47345955528921363,
+    "rmse": 0.6078213201251083,
+    "mape": 11.806886613025252,
+    "n": 537
+  },
+  "arch1_test_metrics_vs_rv20": {
+    "mae": 1.538133334021027,
+    "rmse": 1.9479697211543494,
+    "mape": 54.03106100679206,
+    "n": 537
+  }
+}

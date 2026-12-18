@@ -1,0 +1,9 @@
+{
+  "n_total": 2681,
+  "train_rows": 2144,
+  "test_rows": 537,
+  "train_end_date": "2024-10-02",
+  "test_start_date": "2024-10-03",
+  "train_frac": 0.8,
+  "rule": "single chronological cut on merged index; zero shuffling"
+}

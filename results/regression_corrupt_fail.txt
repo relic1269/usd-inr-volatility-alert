@@ -1,0 +1,8 @@
+REGRESSION CAUGHT AS EXPECTED: REGRESSION NOT CAUGHT: draft shows 2.87, payload says 2.86
+Traceback (most recent call last):
+  File "/home/z/my-project/download/v1-ftba/test_alerts.py", line 255, in <module>
+    run_regression()
+  File "/home/z/my-project/download/v1-ftba/test_alerts.py", line 242, in run_regression
+    assert good in fake_draft, (
+           ^^^^^^^^^^^^^^^^^^
+AssertionError: REGRESSION NOT CAUGHT: draft shows 2.87, payload says 2.86

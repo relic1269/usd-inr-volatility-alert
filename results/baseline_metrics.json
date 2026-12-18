@@ -1,0 +1,215 @@
+{
+  "metrics": [
+    {
+      "model": "naive",
+      "mae": 0.18421560946022633,
+      "rmse": 0.3754831983947044,
+      "mape": 4.438363067727807,
+      "n_test": 537
+    },
+    {
+      "model": "ses_alpha006",
+      "mae": 0.7321169698390582,
+      "rmse": 0.926461456358151,
+      "mape": 17.399092331877096,
+      "n_test": 537
+    },
+    {
+      "model": "ses_optimal",
+      "mae": 0.18421560929316153,
+      "rmse": 0.37548319827327287,
+      "mape": 4.4383630626248864,
+      "n_test": 537
+    },
+    {
+      "model": "ets",
+      "mae": 0.18431439500202576,
+      "rmse": 0.3755704407041829,
+      "mape": 4.441588092444714,
+      "n_test": 537
+    },
+    {
+      "model": "ewma_riskmetrics",
+      "mae": 0.43218350674852196,
+      "rmse": 0.550037689304146,
+      "mape": 10.241203038825475,
+      "n_test": 537
+    }
+  ],
+  "n_test": 537,
+  "test_window": [
+    "2024-10-03",
+    "2026-12-11"
+  ],
+  "notes": {
+    "units": "annualized % volatility; y_true = actual rv20 on test dates",
+    "protocol": "one-step-ahead rolling: forecast for t uses actuals up to t-1 only",
+    "ses_alpha006": "SES fixed smoothing_level=0.06; fit once on train (initialization estimated); level carried forward and updated with observed rv20[t-1] daily; no per-step refit (alpha is fixed).",
+    "ses_optimal": "same recursion with statsmodels optimal alpha (1.000000) fitted on train rv20.",
+    "ets": "ETS(A,A) additive trend (beat damped on train AIC -4327.463 vs -4326.326); refit every 21 obs on expanding window, state carried + updated daily between refits.",
+    "ewma_riskmetrics": "RiskMetrics EWMA on RETURNS (r100 %), NOT rv20: sigma2_t = 0.94*sigma2_{t-1} + 0.06*r_t^2 (day-t variance uses the day-t return, same information set as rv20[t] whose 20-day window contains r_t); annualized sqrt(sigma2_t)*sqrt(252); lambda=0.94 fixed (no fitted parameters); seed = mean of first 30 squared returns (train)."
+  },
+  "ets_refit_log": {
+    "refit_every_n_obs": 21,
+    "n_refits_on_test_window": 26,
+    "refit_points": [
+      {
+        "test_pos": 0,
+        "date": "2024-10-03",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 21,
+        "date": "2024-11-04",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 42,
+        "date": "2024-12-05",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 63,
+        "date": "2025-01-08",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 84,
+        "date": "2025-02-07",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 105,
+        "date": "2025-03-11",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 126,
+        "date": "2025-04-09",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 147,
+        "date": "2025-05-13",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 168,
+        "date": "2025-06-12",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 189,
+        "date": "2025-07-15",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 210,
+        "date": "2025-08-13",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 231,
+        "date": "2025-09-15",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 252,
+        "date": "2025-10-15",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 273,
+        "date": "2025-11-14",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 294,
+        "date": "2025-12-16",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 315,
+        "date": "2026-01-20",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 336,
+        "date": "2026-02-19",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 357,
+        "date": "2026-03-20",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 378,
+        "date": "2026-04-22",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 399,
+        "date": "2026-05-22",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 420,
+        "date": "2026-06-24",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 441,
+        "date": "2026-07-24",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 462,
+        "date": "2026-08-24",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 483,
+        "date": "2026-09-24",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 504,
+        "date": "2026-10-26",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      },
+      {
+        "test_pos": 525,
+        "date": "2026-11-25",
+        "alpha": 0.9999999850988388,
+        "beta": 0.0
+      }
+    ],
+    "state_between_refits": "level+slope carried forward and updated daily with observed rv20[t-1]"
+  }
+}

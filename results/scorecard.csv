@@ -1,0 +1,9 @@
+model,mae,rmse,mape,n_test,units
+naive,0.1842,0.3755,4.4384,537,annualized vol % vs rv20 actual
+ses_optimal,0.1842,0.3755,4.4384,537,annualized vol % vs rv20 actual
+ets,0.1843,0.3756,4.4416,537,annualized vol % vs rv20 actual
+arima_rv20,0.1942,0.3707,4.8521,537,annualized vol % vs rv20 actual
+ewma_riskmetrics,0.4322,0.55,10.2412,537,annualized vol % vs rv20 actual
+garch11,0.4735,0.6078,11.8069,537,annualized vol % vs rv20 actual
+ses_alpha006,0.7321,0.9265,17.3991,537,annualized vol % vs rv20 actual
+arch1,1.5381,1.948,54.0311,537,annualized vol % vs rv20 actual

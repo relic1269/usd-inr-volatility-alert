@@ -1,0 +1,78 @@
+{
+  "definition": "one-step-ahead forecasts (info <= t-1) on the 537-day holdout; actual stress days = rv20 in AMBER/RED band by train-set thresholds; hit rate = flagged/actual-stress; false alarms = flagged GREEN days / flagged",
+  "actual_stress_days_total": 137,
+  "models": {
+    "naive": {
+      "hit_rate_pct": 91.24,
+      "actual_stress_days": 137,
+      "flagged_days": 136,
+      "hits": 125,
+      "missed_stress_days": 12,
+      "false_alarms": 11,
+      "false_alarm_rate_pct": 8.09
+    },
+    "ses_alpha006": {
+      "hit_rate_pct": 47.45,
+      "actual_stress_days": 137,
+      "flagged_days": 93,
+      "hits": 65,
+      "missed_stress_days": 72,
+      "false_alarms": 28,
+      "false_alarm_rate_pct": 30.11
+    },
+    "ses_optimal": {
+      "hit_rate_pct": 91.24,
+      "actual_stress_days": 137,
+      "flagged_days": 136,
+      "hits": 125,
+      "missed_stress_days": 12,
+      "false_alarms": 11,
+      "false_alarm_rate_pct": 8.09
+    },
+    "ets": {
+      "hit_rate_pct": 90.51,
+      "actual_stress_days": 137,
+      "flagged_days": 135,
+      "hits": 124,
+      "missed_stress_days": 13,
+      "false_alarms": 11,
+      "false_alarm_rate_pct": 8.15
+    },
+    "ewma_riskmetrics": {
+      "hit_rate_pct": 77.37,
+      "actual_stress_days": 137,
+      "flagged_days": 129,
+      "hits": 106,
+      "missed_stress_days": 31,
+      "false_alarms": 23,
+      "false_alarm_rate_pct": 17.83
+    },
+    "arima_rv20": {
+      "hit_rate_pct": 91.24,
+      "actual_stress_days": 137,
+      "flagged_days": 137,
+      "hits": 125,
+      "missed_stress_days": 12,
+      "false_alarms": 12,
+      "false_alarm_rate_pct": 8.76
+    },
+    "arch1": {
+      "hit_rate_pct": 29.93,
+      "actual_stress_days": 137,
+      "flagged_days": 102,
+      "hits": 41,
+      "missed_stress_days": 96,
+      "false_alarms": 61,
+      "false_alarm_rate_pct": 59.8
+    },
+    "garch11": {
+      "hit_rate_pct": 75.18,
+      "actual_stress_days": 137,
+      "flagged_days": 126,
+      "hits": 103,
+      "missed_stress_days": 34,
+      "false_alarms": 23,
+      "false_alarm_rate_pct": 18.25
+    }
+  }
+}

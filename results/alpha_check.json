@@ -1,0 +1,15 @@
+{
+  "series_used": "r100 squared (daily squared percent log returns) \u2014 the RiskMetrics variance input",
+  "ses_alpha": 0.06,
+  "ewma_lambda": 0.94,
+  "identities": {
+    "recursion_ses": "l_t = alpha*y_t + (1-alpha)*l_{t-1}",
+    "recursion_ewma": "s2_t = lambda*s2_{t-1} + (1-lambda)*y_t",
+    "note": "with 1-lambda == alpha and identical seeds the two recursions are the same map"
+  },
+  "max_abs_difference": 8.881784197001252e-16,
+  "equivalence_threshold": 1e-10,
+  "equivalent": true,
+  "optimal_ses_alpha_on_train_rv20": 0.9999999850988388,
+  "optimal_alpha_note": "statsmodels optimal alpha on train rv20 hits the upper boundary (~1.0): rv20's 20-day rolling window makes it near a random walk in level, so SSE-optimal smoothing wants no smoothing. This is exactly why the FIXED alpha=0.06 RiskMetrics-style choice is retained as the usable baseline (and the naive model then becomes a strong competitor)."
+}

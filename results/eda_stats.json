@@ -1,0 +1,53 @@
+{
+  "series": "r_t = 100 * daily log return of DEXINUS (percent), rv20 as defined",
+  "r_t_full_sample": {
+    "count": 2680,
+    "mean": 0.012211392510133695,
+    "std": 0.3149934828061285,
+    "min": -1.9438628596271101,
+    "max": 2.2138447242406656,
+    "skewness": 0.24687700794799602,
+    "excess_kurtosis": 3.9452637230411005,
+    "jarque_bera_stat": 1756.8528804350442,
+    "jarque_bera_p": 0.0,
+    "n_abs_gt_2sigma": 166,
+    "normal_expectation_n_2sigma": 121.94
+  },
+  "r_t_train_only": {
+    "count": 2143,
+    "mean": 0.010753548091360804,
+    "std": 0.3171568336350164,
+    "min": -1.9438628596271101,
+    "max": 2.2138447242406656,
+    "skewness": 0.3885303763399269,
+    "excess_kurtosis": 4.147967284545305,
+    "jarque_bera_stat": 1580.9370803443276,
+    "jarque_bera_p": 0.0,
+    "n_abs_gt_2sigma": 125,
+    "normal_expectation_n_2sigma": 97.51
+  },
+  "rv20_full_sample": {
+    "count": 2661,
+    "mean": 4.612487327146943,
+    "std": 1.9369582966147612,
+    "min": 0.7337647721695478,
+    "max": 12.76105442053575,
+    "p5": 1.3167413152425869,
+    "p25": 3.3711247683948855,
+    "median": 4.526324344503264,
+    "p75": 5.6873396008091515,
+    "p90": 6.921733509164111,
+    "p95": 7.954360219325432,
+    "kurtosis": 1.4352223403209,
+    "last_value": 6.512064986851547,
+    "last_date": "2026-12-11"
+  },
+  "rv20_train_only": {
+    "count": 2124,
+    "mean": 4.6358322959765355,
+    "p75": 5.685913521551279,
+    "p90": 7.035803581731345,
+    "p95": 8.08100592771995
+  },
+  "note": "Full-sample blocks are descriptive EDA only; all fitted models use train only. rv20 kurtosis is pandas Fisher (normal=0)."
+}

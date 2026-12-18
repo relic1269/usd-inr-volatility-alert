@@ -1,0 +1,9 @@
+{
+  "p75": 5.6859,
+  "p90": 7.0358,
+  "green_max": 5.6859,
+  "amber_max": 7.0358,
+  "rule": "GREEN < p75; AMBER p75..p90; RED > p90 (train-set percentiles)",
+  "source": "training-set rv20 percentiles (2016-01-04..2024-10-02)",
+  "computed_from_rows": 2124
+}

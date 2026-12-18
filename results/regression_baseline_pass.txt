@@ -1,0 +1,17 @@
+PASS 1: no leftover '.' strings in merged panel
+PASS 2: dates strictly ascending and unique
+PASS 3: zero silent zero-fills — merged values verbatim in raw pulls
+PASS 4: Frankfurter live ok (92.09, 2026-12-17)
+PASS 5: staleness detector symmetric & limit-aware (2 bd ok)
+PASS 6: no leakage (train ends 2024-10-02, test starts 2024-10-03)
+PASS 7: all holdout forecasts finite (no NaN/inf)
+PASS 8: GARCH(1,1) persistence 0.9990 < 1
+PASS 9: SES alpha=0.06 ≡ EWMA lambda=0.94 (max diff 8.9e-16)
+PASS 10: VaR strictly increasing ['1.75', '2.63', '3.51'] Cr
+PASS 11: payload has all required keys
+PASS 12: tier AMBER matches threshold logic
+PASS 13: draft numbers verbatim from payload
+PASS 14: stripped/stale inputs -> 'data unavailable / stale'
+PASS 15: human-approval disclaimer in every draft
+
+ALL 15 ASSERTS PASSED (baseline)
