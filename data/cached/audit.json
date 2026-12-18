@@ -1,0 +1,53 @@
+{
+  "fetched_at_utc": "2026-12-17T20:35:11.236109+00:00",
+  "DEXINUS": {
+    "rows_pulled": 2855,
+    "na_dropped": 121,
+    "first_date": "2016-01-04",
+    "last_date": "2026-12-11"
+  },
+  "DCOILBRENTEU": {
+    "rows_pulled": 2857,
+    "na_dropped": 76,
+    "first_date": "2016-01-04",
+    "last_date": "2026-12-15"
+  },
+  "DGS10": {
+    "rows_pulled": 2857,
+    "na_dropped": 119,
+    "first_date": "2016-01-04",
+    "last_date": "2026-12-15"
+  },
+  "DTWEXBGS": {
+    "rows_pulled": 2855,
+    "na_dropped": 126,
+    "first_date": "2016-01-04",
+    "last_date": "2026-12-11"
+  },
+  "VIXCLS": {
+    "rows_pulled": 2858,
+    "na_dropped": 69,
+    "first_date": "2016-01-04",
+    "last_date": "2026-12-16"
+  },
+  "frankfurter_live": {
+    "ok": true,
+    "date": "2026-12-17",
+    "base": "USD",
+    "quote": "INR",
+    "rate": 92.09,
+    "fetched_at_utc": "2026-12-17 20:36:01"
+  },
+  "live_vs_fred_gap_bd": 4,
+  "fred_target_last_date": "2026-12-11",
+  "data_status": "ok",
+  "merged_rows": 2681,
+  "merged_columns": [
+    "DEXINUS",
+    "DCOILBRENTEU",
+    "DGS10",
+    "DTWEXBGS",
+    "VIXCLS"
+  ],
+  "cached_to": "/home/z/my-project/download/v1-ftba/data/cached/merged_daily.csv"
+}
